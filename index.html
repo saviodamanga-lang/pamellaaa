@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Desde 2019 — um livro de Sávio para Pamella</title>
+  <meta name="theme-color" content="#30151F">
+  <meta name="description" content="Uma história que ainda está sendo escrita.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Pinyon+Script&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="closed">
+
+  <!-- ============ Ornamentos (SVG reutilizáveis) ============ -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <!-- Flor delicada de cinco pétalas -->
+      <symbol id="flower" viewBox="0 0 40 40">
+        <g fill="currentColor" fill-opacity=".28" stroke="currentColor" stroke-width=".9">
+          <ellipse cx="20" cy="10.5" rx="5" ry="9"/>
+          <ellipse cx="20" cy="10.5" rx="5" ry="9" transform="rotate(72 20 20)"/>
+          <ellipse cx="20" cy="10.5" rx="5" ry="9" transform="rotate(144 20 20)"/>
+          <ellipse cx="20" cy="10.5" rx="5" ry="9" transform="rotate(216 20 20)"/>
+          <ellipse cx="20" cy="10.5" rx="5" ry="9" transform="rotate(288 20 20)"/>
+        </g>
+        <circle cx="20" cy="20" r="3" fill="currentColor"/>
+      </symbol>
+
+      <!-- Canto floral (desenhado no canto superior esquerdo) -->
+      <symbol id="corner" viewBox="0 0 100 100">
+        <g fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round">
+          <path d="M5 5 H44"/>
+          <path d="M5 5 V44"/>
+          <path d="M16 16 C 36 17, 50 31, 53 52 C 55 67, 67 77, 86 79"/>
+          <path d="M16 16 C 17 36, 31 50, 53 52"/>
+        </g>
+        <g fill="currentColor" fill-opacity=".75">
+          <ellipse cx="35" cy="24" rx="8" ry="3" transform="rotate(28 35 24)"/>
+          <ellipse cx="24" cy="36" rx="8" ry="3" transform="rotate(62 24 36)"/>
+          <ellipse cx="61" cy="66" rx="8" ry="3" transform="rotate(48 61 66)"/>
+          <ellipse cx="76" cy="77" rx="7" ry="2.6" transform="rotate(20 76 77)"/>
+          <ellipse cx="50" cy="40" rx="6" ry="2.4" transform="rotate(-30 50 40)"/>
+        </g>
+        <use href="#flower" x="3" y="3" width="24" height="24"/>
+        <use href="#flower" x="80" y="72" width="14" height="14"/>
+      </symbol>
+
+      <!-- Divisor com flor -->
+      <symbol id="divider" viewBox="0 0 140 18">
+        <g fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round">
+          <path d="M2 9 H54"/>
+          <path d="M86 9 H138"/>
+        </g>
+        <circle cx="58" cy="9" r="1.3" fill="currentColor"/>
+        <circle cx="82" cy="9" r="1.3" fill="currentColor"/>
+        <use href="#flower" x="61" y="0" width="18" height="18"/>
+      </symbol>
+
+      <!-- Ramo de louros (gratidão) -->
+      <symbol id="laurel" viewBox="0 0 160 70">
+        <path d="M8 52 Q80 4 152 52" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+        <g fill="currentColor" fill-opacity=".5" stroke="currentColor" stroke-width=".8">
+          <ellipse cx="26" cy="42" rx="10" ry="3.6" transform="rotate(-48 26 42)"/>
+          <ellipse cx="40" cy="30" rx="10" ry="3.6" transform="rotate(-36 40 30)"/>
+          <ellipse cx="58" cy="21" rx="10" ry="3.6" transform="rotate(-20 58 21)"/>
+          <ellipse cx="80" cy="17" rx="10" ry="3.6"/>
+          <ellipse cx="102" cy="21" rx="10" ry="3.6" transform="rotate(20 102 21)"/>
+          <ellipse cx="120" cy="30" rx="10" ry="3.6" transform="rotate(36 120 30)"/>
+          <ellipse cx="134" cy="42" rx="10" ry="3.6" transform="rotate(48 134 42)"/>
+          <ellipse cx="34" cy="52" rx="9" ry="3.2" transform="rotate(30 34 52)"/>
+          <ellipse cx="62" cy="38" rx="9" ry="3.2" transform="rotate(24 62 38)"/>
+          <ellipse cx="98" cy="38" rx="9" ry="3.2" transform="rotate(-24 98 38)"/>
+          <ellipse cx="126" cy="52" rx="9" ry="3.2" transform="rotate(-30 126 52)"/>
+        </g>
+      </symbol>
+
+      <!-- Coração em traço fino (abraços) -->
+      <symbol id="embrace" viewBox="0 0 120 110">
+        <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+          <path d="M60 102 C14 68 6 34 28 20 C44 10 58 20 60 32 C62 20 76 10 92 20 C114 34 106 68 60 102Z"/>
+          <path d="M60 84 C30 62 26 42 40 33 C50 27 58 33 60 41 C62 33 70 27 80 33 C94 42 90 62 60 84Z" stroke-opacity=".6"/>
+        </g>
+      </symbol>
+
+      <!-- Setas e ícones -->
+      <symbol id="i-prev" viewBox="0 0 24 24"><path d="M15 5 8 12l7 7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-restart" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 1 0 2.6-5.9"/><path d="M4 4v4.5h4.5"/></g></symbol>
+      <symbol id="i-music" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V6l10-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/></g></symbol>
+    </defs>
+  </svg>
+
+  <div class="ambience" aria-hidden="true"></div>
+
+  <!-- ============ Palco do livro ============ -->
+  <main class="stage" id="stage">
+    <div class="book-wrap" id="bookWrap">
+      <div class="book-shift" id="bookShift">
+        <div class="book" id="book" aria-live="off"></div>
+      </div>
+    </div>
+  </main>
+
+  <button class="btn-open" id="openBtn" type="button">Abrir o livro</button>
+  <p class="hint" id="hint">Use as setas do teclado ou deslize para virar as páginas</p>
+
+  <nav class="controls" id="controls" aria-label="Navegação do livro">
+    <button class="icon-btn" id="prevBtn" type="button" aria-label="Página anterior"><svg><use href="#i-prev"/></svg></button>
+    <span class="indicator" id="indicator" aria-live="polite">Capa</span>
+    <button class="icon-btn" id="nextBtn" type="button" aria-label="Próxima página"><svg><use href="#i-next"/></svg></button>
+    <span class="sep" aria-hidden="true"></span>
+    <button class="icon-btn" id="restartBtn" type="button" aria-label="Reiniciar a leitura" title="Reiniciar a leitura"><svg><use href="#i-restart"/></svg></button>
+  </nav>
+
+  <button class="music-btn" id="musicBtn" type="button" aria-pressed="false" aria-label="Ligar música de fundo" title="Música de fundo (opcional)">
+    <svg><use href="#i-music"/></svg>
+    <span class="music-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+  </button>
+
+  <div class="petals" id="petals" aria-hidden="true"></div>
+
+  <!-- ============ Conteúdo das páginas (clonado pelo script) ============ -->
+  <div id="source" hidden>
+
+    <!-- 00 · CAPA -->
+    <article class="page cover" data-index="0">
+      <svg class="corner c-tl"><use href="#corner"/></svg>
+      <svg class="corner c-tr"><use href="#corner"/></svg>
+      <svg class="corner c-bl"><use href="#corner"/></svg>
+      <svg class="corner c-br"><use href="#corner"/></svg>
+      <div class="cover-frame"></div>
+      <div class="cover-content">
+        <p class="cover-top">Um livro de Sávio</p>
+        <svg class="cover-flower"><use href="#flower"/></svg>
+        <h1 class="cover-title"><span class="t-desde">Desde</span><span class="t-year">2019</span></h1>
+        <svg class="cover-divider"><use href="#divider"/></svg>
+        <p class="cover-sub">Uma história que ainda está sendo escrita...</p>
+        <p class="cover-for">Para Pamella</p>
+      </div>
+    </article>
+
+    <!-- 01 · DEDICATÓRIA -->
+    <article class="page dedication" data-index="1">
+      <svg class="corner"><use href="#corner"/></svg>
+      <div class="ded-inner">
+        <svg class="ded-flower"><use href="#flower"/></svg>
+        <p class="ded-label">Dedicatória</p>
+        <p class="ded-text">Para Pamella,<br>com todo o carinho<br>que existe em mim.</p>
+        <svg class="divider"><use href="#divider"/></svg>
+        <p class="ded-author">Sávio</p>
+      </div>
+    </article>
+
+    <!-- 02 · PRÓLOGO -->
+    <article class="page chapter numbered" data-index="2">
+      <svg class="corner"><use href="#corner"/></svg>
+      <header class="ch-head">
+        <span class="ch-num">Prólogo</span>
+        <h2>Antes de começar</h2>
+        <svg class="divider"><use href="#divider"/></svg>
+      </header>
+      <div class="ch-body">
+        <p class="epigraph">Algumas histórias começam muito antes de percebermos que estamos vivendo uma delas.</p>
+        <p class="drop">Existem pessoas que chegam à nossa vida sem anúncio e sem cerimônia. Chegam de mansinho, ocupam um lugar que nem sabíamos estar vazio e, quando percebemos, já fazem parte de quem somos.</p>
+        <p>Este livro é sobre uma dessas pessoas. Eu o escrevi para você, Pamella, porque algumas coisas são grandes demais para serem ditas no meio de uma conversa comum. Elas pedem papel, pedem tempo e pedem um pouco de coragem.</p>
+        <p>Então vá devagar. Vire cada página com calma. Tudo o que está aqui é verdadeiro.</p>
+      </div>
+    </article>
+
+    <!-- 03 · CAPÍTULO 1 -->
+    <article class="page chapter numbered" data-index="3">
+      <svg class="corner"><use href="#corner"/></svg>
+      <header class="ch-head">
+        <span class="ch-num">Capítulo 01</span>
+        <h2>Tudo começou na escola</h2>
+        <svg class="divider"><use href="#divider"/></svg>
+      </header>
+      <div class="ch-body">
+        <p class="drop">Foi em 2019, na escola. Não houve trilha sonora, nem um momento que parecesse importante na hora. Foi só mais um dia entre tantos, e é justamente isso que torna tudo tão bonito de lembrar agora.</p>
+        <p>Naquele tempo, eu não tinha como saber que o seu nome ficaria. Não tinha como saber que, anos depois, estaria escrevendo estas linhas para você.</p>
+        <p>Hoje eu olho para trás e percebo uma coisa curiosa: o começo das histórias mais importantes quase nunca parece importante. Ele se disfarça de rotina, de dia comum, de mais um rosto na escola. Só o tempo revela o que era, de fato, um começo.</p>
+        <p>O tempo revelou. E eu fico feliz que tenha revelado.</p>
+      </div>
+    </article>
+
+    <!-- 04 · CAPÍTULO 2 -->
+    <article class="page chapter numbered" data-index="4">
+      <svg class="corner"><use href="#corner"/></svg>
+      <header class="ch-head">
+        <span class="ch-num">Capítulo 02</span>
+        <h2>Tantas coisas mudaram</h2>
+        <svg class="divider"><use href="#divider"/></svg>
+      </header>
+      <div class="ch-body">
+        <p class="drop">De 2019 até aqui, quase tudo mudou. Eu mudei, e muito. Mudaram os meus pensamentos, os meus planos, o jeito de enxergar a vida e até o tamanho dos meus medos.</p>
+        <p>Hoje faz mais ou menos metade da minha vida que conheço você. Pense nisso: metade de tudo o que vivi tem o seu nome em algum lugar.</p>
+        <p>Nesses anos, você acompanhou uma parte enorme da minha trajetória. Esteve por perto enquanto eu ia me tornando quem sou, com os meus acertos e também com as minhas fases mais difíceis.</p>
+        <p>Algumas pessoas passam pela nossa vida como quem passa por uma estação. Você ficou. E ficar, eu aprendi, é uma das formas mais raras de carinho.</p>
+      </div>
+    </article>
+
+    <!-- 05 · CAPÍTULO 3 (página especial) -->
+    <article class="page chapter numbered framed special-hard" data-index="5">
+      <svg class="watermark wm-laurel"><use href="#laurel"/></svg>
+      <header class="ch-head">
+        <span class="ch-num">Capítulo 03</span>
+        <h2>Nos dias difíceis</h2>
+        <svg class="divider"><use href="#divider"/></svg>
+      </header>
+      <div class="ch-body">
+        <p class="drop">Existe um período da minha vida que eu não escolheria viver de novo, mas que me mostrou quem estava comigo: a luta contra o câncer.</p>
+        <p>Não quero que este livro seja sobre a doença, porque você nunca me tratou como se eu fosse só isso. Mas eu não poderia escrever a nossa história sem falar do que você fez.</p>
+        <p>Você conversava comigo. Você se preocupava de verdade. E você chorou por mim, Pamella. Aquilo não era obrigação. Era cuidado, era o seu coração tentando carregar um pouco do peso que era meu.</p>
+        <p>Eu nunca esqueci. Cada conversa, cada preocupação e cada lágrima sua tiveram um significado enorme. Obrigado por ter estado lá.</p>
+      </div>
+    </article>
+
+    <!-- 06 · CAPÍTULO 4 (página dos abraços) -->
+    <article class="page chapter numbered framed special-hug" data-index="6">
+      <svg class="watermark wm-heart"><use href="#embrace"/></svg>
+      <header class="ch-head">
+        <span class="ch-num">Capítulo 04</span>
+        <h2>O conforto dos seus abraços</h2>
+        <svg class="divider"><use href="#divider"/></svg>
+      </header>
+      <div class="ch-body">
+        <p class="drop">Se me pedissem para guardar uma única lembrança sua, eu pediria para guardar os seus abraços.</p>
+        <p>Existe algo neles que eu não sei explicar direito. Quando você me abraça, o barulho de dentro de mim diminui. As preocupações ficam menores, o mundo fica mais devagar e tudo parece, por alguns segundos, estar exatamente onde deveria estar.</p>
+        <p>Nos seus braços eu encontro conforto. Encontro carinho. Encontro segurança, aquela sensação rara de poder baixar a guarda e simplesmente ser.</p>
+        <p>Alguns abraços são só um gesto. Os seus são um lugar. Um lugar para onde eu quero poder voltar sempre que a vida pesar um pouco mais.</p>
+      </div>
+    </article>
+
+    <!-- 07 · CAPÍTULO 5 -->
+    <article class="page chapter numbered" data-index="7">
+      <svg class="corner"><use href="#corner"/></svg>
+      <header class="ch-head">
+        <span class="ch-num">Capítulo 05</span>
+        <h2>Tudo que admiro em você</h2>
+        <svg class="divider"><use href="#divider"/></svg>
+      </header>
+      <div class="ch-body">
+        <p class="drop">Eu admiro o seu rosto, e não consigo fingir que não. Admiro o seu cabelo, o seu sorriso, o jeito como você é bonita sem precisar se esforçar para isso. A sua beleza é real e eu não me canso de reparar nela.</p>
+        <p>Mas se fosse só isso, eu não estaria escrevendo um livro.</p>
+        <p>O que me prende de verdade são as suas atitudes. O jeito como você cuida de quem gosta. A sua personalidade, que é só sua e não se parece com a de ninguém. A sua sensibilidade, que eu vi de perto quando mais precisei.</p>
+        <p>A beleza foi o que primeiro chamou a minha atenção. O que ficou foi o conjunto: quem você é por inteiro.</p>
+      </div>
+    </article>
+
+    <!-- 08 · CAPÍTULO 6 -->
+    <article class="page chapter numbered" data-index="8">
+      <svg class="corner"><use href="#corner"/></svg>
+      <header class="ch-head">
+        <span class="ch-num">Capítulo 06</span>
+        <h2>O começo de nós dois</h2>
+        <svg class="divider"><use href="#divider"/></svg>
+      </header>
+      <div class="ch-body">
+        <p class="drop">Agora estamos no começo, e eu quero ser honesto sobre isso: é um começo. Ainda estamos descobrindo como é estar juntos, e eu não tenho pressa nenhuma.</p>
+        <p>Existe uma beleza especial em começar algo novo com alguém que já faz parte da sua história há tantos anos. Eu não preciso me apresentar, porque você já conhece boa parte de mim. E, ao mesmo tempo, tudo é novidade, porque agora olhamos um para o outro de um jeito diferente.</p>
+        <p>Quero fazer isso com calma. Quero cuidar de cada etapa e deixar as coisas acontecerem no tempo certo, sem atropelar nada.</p>
+        <p>Namorar você é a continuação de uma história que já era bonita antes de ter nome.</p>
+      </div>
+    </article>
+
+    <!-- 09 · CAPÍTULO 7 -->
+    <article class="page chapter numbered" data-index="9">
+      <svg class="corner"><use href="#corner"/></svg>
+      <header class="ch-head">
+        <span class="ch-num">Capítulo 07</span>
+        <h2>O futuro que imagino</h2>
+        <svg class="divider"><use href="#divider"/></svg>
+      </header>
+      <div class="ch-body">
+        <p class="drop">Às vezes eu me permito sonhar. Não como quem exige, nem como quem promete o impossível, mas como quem deseja de coração. E quando sonho, você está lá.</p>
+        <p>Imagino você como mãe dos meus filhos, cuidando deles com o mesmo carinho que sempre teve com quem ama. Imagino nós dois construindo uma vida próspera, trabalhando lado a lado por conquistas que possamos chamar de nossas. Imagino viajar o mundo ao seu lado e conhecer lugares novos de mãos dadas com você.</p>
+        <p>Imagino crescermos juntos, como pessoas e como casal, errando e aprendendo.</p>
+        <p>São só sonhos, Pamella. Você não me deve nenhum deles. Eu só queria que soubesse que, se a vida deixar, é com você que eu gostaria de realizá-los.</p>
+      </div>
+    </article>
+
+    <!-- 10 · CAPÍTULO 8 -->
+    <article class="page chapter numbered" data-index="10">
+      <svg class="corner"><use href="#corner"/></svg>
+      <header class="ch-head">
+        <span class="ch-num">Capítulo 08</span>
+        <h2>Se eu pudesse te dizer tudo</h2>
+        <svg class="divider"><use href="#divider"/></svg>
+      </header>
+      <div class="ch-body">
+        <p class="drop">Se eu pudesse te dizer tudo, começaria pelo obrigado. Obrigado por ter estado ao meu lado quando foi difícil, por cada palavra, por cada preocupação, por cada lágrima.</p>
+        <p>Continuaria dizendo que admiro você: o seu rosto, o seu cabelo, o seu sorriso e, muito mais, a pessoa que existe por trás deles.</p>
+        <p>Diria que os seus abraços são o meu lugar mais seguro, e que o tempo ao seu lado me ensinou que algumas pessoas valem a espera.</p>
+        <p>E terminaria, sem pressa e sem medo:</p>
+        <p class="highlight">Eu faria tudo por você, minha princesa.</p>
+        <p>Não porque eu deva. Porque eu quero. E porque você merece.</p>
+      </div>
+    </article>
+
+    <!-- 11 · EPÍLOGO -->
+    <article class="page chapter numbered" data-index="11">
+      <svg class="corner"><use href="#corner"/></svg>
+      <header class="ch-head">
+        <span class="ch-num">Epílogo</span>
+        <h2>Nossa história ainda está sendo escrita</h2>
+        <svg class="divider"><use href="#divider"/></svg>
+      </header>
+      <div class="ch-body">
+        <p class="drop">Chegamos à última página, mas este livro não é um fim. É só um marco, o lugar onde parei para registrar o que sinto antes de continuar.</p>
+        <p>Em 2019, ninguém sabia o que seria de nós dois. Hoje existe um começo, um carinho e um sonho que cabe no futuro. Esta é uma daquelas histórias que começam antes de a gente perceber.</p>
+        <p>Ainda há muitas páginas em branco, e são elas que eu mais gosto de olhar. Vamos escrevê-las juntos, no nosso ritmo, com o cuidado de quem sabe o valor do que tem.</p>
+        <p class="sign">Com amor,<br><span>Sávio</span></p>
+      </div>
+    </article>
+
+    <!-- 12 · ENCERRAMENTO -->
+    <article class="page pg-fim" data-index="12">
+      <svg class="corner"><use href="#corner"/></svg>
+      <div class="fim-inner">
+        <svg class="fim-flower"><use href="#flower"/></svg>
+        <p class="fim-small">Fim deste livro</p>
+        <h2 class="fim-title">Mas não<br>da nossa história</h2>
+        <svg class="divider"><use href="#divider"/></svg>
+        <p class="fim-names">Sávio &amp; Pamella</p>
+        <p class="fim-year">Desde 2019</p>
+        <button class="btn-restart" type="button" data-action="restart">Reler desde o início</button>
+      </div>
+    </article>
+
+    <!-- 13 · CONTRACAPA -->
+    <article class="page backcover" data-index="13">
+      <div class="cover-frame"></div>
+      <svg class="cover-flower"><use href="#flower"/></svg>
+    </article>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
